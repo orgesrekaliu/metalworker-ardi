@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "services": "Shërbimet",
+    "project": "Projektet",
+    "about": "Rreth Nesh",
+    "contact": "Kontakti"
+  },
+
+  "hero": {
+    "title": "Punim Metali",
+    "subtitle": "I Kthyer në Art",
+    "description": "Zgjidhje profesionale të punimit të metalit për projekte rezidenciale dhe komerciale. Nga porta të personalizuara deri te elemente arkitektonike, ne e realizojmë vizionin tuaj me precizion dhe mjeshtëri.",
+    "contactButton": "Na Kontaktoni",
+    "experience": "25+ Vite Përvojë"
+  },
+
+  "services": {
+    "title": "Shërbimet Tona",
+    "subtitle": "Ekspertizë në çdo detaj të metalit",
+
+    "gates": {
+      "title": "Porta & Rrethoja të Personalizuara",
+      "desc": "Porta, parmakë dhe rrethime të sigurta dhe estetike, të përshtatura sipas karakterit të pronës suaj."
+    },
+
+    "structural": {
+      "title": "Punime Strukturore Metalike",
+      "desc": "Punime çeliku strukturore për ndërtesa komerciale, ura dhe projekte infrastrukturore."
+    },
+
+    "art": {
+      "title": "Punime Artistike Metalike",
+      "desc": "Skulptura, mobilje dhe elemente dekorative të punuara me porosi që e shndërrojnë metalin në art."
+    }
+  },
+
+  "portfolio": {
+    "title": "Projektet e Fundit",
+    "subtitle": "Një përzgjedhje e punimeve tona më të mira",
+    "placeholder": "Vendosni imazhet e projekteve këtu"
+  },
+
+  "about": {
+    "title": "Rreth ARDI",
+    "p1": "Për më shumë se dy dekada, ARDI ka qenë lider në mjeshtërinë e punimit të metalit, duke kombinuar teknikat tradicionale me inovacionin modern.",
+    "p2": "Ekipi ynë i mjeshtërve profesionistë krenohet me çdo projekt, nga punime të vogla rezidenciale deri te instalime të mëdha komerciale.",
+    "projects": "Projekte",
+    "years": "Vite",
+    "satisfaction": "Kënaqësi"
+  },
+
+  
+  "contact": {
+    "title": "Informata Kontakti",
+    "availablePhone": "Në dispozicion sipas kërkesës",
+"availableEmail": "Në dispozicion sipas kërkesës",
+"availableLocation": "Kosovë / Remote",
+"sent": "Mesazhi u dërgua! (Vetëm demo)",
+    
+
+    "phone": "Telefoni",
+    "email": "Email",
+    "location": "Lokacioni",
+    "address": "123 Industrial Ave, Metalworks District",
+
+    "form": {
+      "name": "Emri",
+      "namePlaceholder": "Emri juaj",
+      "email": "Email",
+      "emailPlaceholder": "emaili@juaj.com",
+      "message": "Mesazhi",
+      "messagePlaceholder": "Na tregoni për projektin tuaj...",
+      "send": "Dërgo Mesazhin"
+    }
+  },
+
+  "footer": {
+    "tagline": "Zgjidhje Profesionale të Metalit",
+    "rights": "© 2026 ARDI Metalworks. Të gjitha të drejtat e rezervuara."
+  }
+}

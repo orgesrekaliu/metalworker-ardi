@@ -1,0 +1,81 @@
+{
+  "nav": {
+    "services": "Services",
+    "project": "Project",
+    "about": "About",
+    "contact": "Contact"
+  },
+
+  "hero": {
+    "title": "Crafting Metal",
+    "subtitle": "Into Art",
+    "description": "Premium metalwork solutions for residential and commercial projects. From custom gates to architectural features, we bring your vision to life with precision and artistry.",
+    "contactButton": "Contact Us",
+    "experience": "25+ Years Experience"
+  },
+
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Expert metalwork for every need",
+
+    "gates": {
+      "title": "Custom Gates & Fencing",
+      "desc": "Secure and stylish gates, railings, and fencing solutions tailored to your property's unique character."
+    },
+
+    "structural": {
+      "title": "Structural Metalwork",
+      "desc": "Industrial-grade structural steel work for commercial buildings, bridges, and infrastructure projects."
+    },
+
+    "art": {
+      "title": "Artistic Metalwork",
+      "desc": "Bespoke sculptures, furniture, and decorative pieces that transform metal into stunning works of art."
+    }
+  },
+
+  "portfolio": {
+    "title": "Recent Projects",
+    "subtitle": "A showcase of our finest work",
+    "placeholder": "Show your project images here"
+  },
+
+  "about": {
+    "title": "About ARDI",
+    "p1": "For over two decades, ARDI has been at the forefront of metalwork craftsmanship, combining traditional techniques with modern innovation to deliver exceptional results.",
+    "p2": "Our team of master craftsmen takes pride in every project, whether it's a small residential commission or a large-scale commercial installation.",
+    "projects": "Projects",
+    "years": "Years",
+    "satisfaction": "Satisfaction"
+  },
+
+    
+  "contact": {
+    "title": "Contact Information",
+
+    "availablePhone": "Available on request",
+"availableEmail": "Available on request",
+"availableLocation": "Kosovo / Remote",
+"sent": "Message sent! (Demo only)",
+
+    "phone": "Phone",
+    "email": "Email",
+    "location": "Location",
+    "address": "123 Industrial Ave, Metalworks District",
+
+    "form": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "email": "Email",
+      "emailPlaceholder": "your@email.com",
+      "message": "Message",
+      "messagePlaceholder": "Tell us about your project...",
+      "send": "Send Message"
+    }
+  },
+
+  "footer": {
+    "tagline": "Premium Metalwork Solutions",
+    "rights": "© 2026 ARDI Metalworks. All rights reserved."
+  }
+}
